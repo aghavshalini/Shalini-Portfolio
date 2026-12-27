@@ -1,0 +1,60 @@
+
+#education {
+  padding: 90px 10%;
+  background: #0f172a;
+}
+
+#education h2 {
+  color: #38bdf8;
+  font-size: 38px;
+  margin-bottom: 40px;
+}
+
+.education-card {
+  background: linear-gradient(145deg, #1e293b, #172554);
+  padding: 35px;
+  border-radius: 16px;
+  border: 1px solid #334155;
+  transition: all 0.3s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-7px);
+  border-color: #38bdf8;
+  box-shadow: 0 12px 28px rgba(56, 189, 248, 0.15);
+}
+
+.education-card h3 {
+  color: #38bdf8;
+  font-size: 23px;
+  margin-bottom: 18px;
+}
+
+.education-card p {
+  color: #e2e8f0;
+  line-height: 2;
+  font-size: 17px;
+}
+
+@media (max-width: 600px) {
+  #education {
+    padding: 60px 6%;
+  }
+
+  #education h2 {
+    font-size: 30px;
+  }
+
+  .education-card {
+    padding: 22px;
+  }
+
+  .education-card h3 {
+    font-size: 20px;
+  }
+
+  .education-card p {
+    font-size: 15px;
+  }
+}
+
