@@ -42,13 +42,31 @@ function Projects() {
         </div>
 
         <div className="project-card">
-          <h3>Personal Portfolio</h3>
-          <p>
-            A personal portfolio website to showcase my skills,
-            education and development projects.
-          </p>
-          <span>React | JavaScript | CSS</span>
-        </div>
+  <h3>Personal Portfolio</h3>
+  <p>
+    A personal portfolio website to showcase my skills,
+    education and development projects.
+  </p>
+  <span>React | JavaScript | CSS</span>
+
+  <a
+    href="https://shalini-portfolio-e24c.vercel.app/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="project-link"
+  >
+    Live Website →
+  </a>
+
+  <a
+    href="https://github.com/aghavshalini/Shalini-Portfolio"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="project-link"
+  >
+    View on GitHub →
+  </a>
+</div>
 
       </div>
     </section>
